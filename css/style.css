@@ -1,0 +1,44 @@
+ul{
+    list-style: none;
+}
+
+ul li{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    height: 60px;
+}
+
+ul li a{
+    height: 60px;
+    display: block;
+    border-left: 10px;
+    border-right: 10px;
+    padding-left: 15px;
+    text-decoration: none;
+    color: black;
+
+}
+
+/* animar los botones */
+ul li a:hover{
+    margin-left: 10px;
+    color: grey;
+    box-shadow: 10px 10px 20px black;
+    /* transform: rotate(4deg) */
+    ;
+}
+td{
+    vertical-align: top;
+}
+
+.OPCIONES{
+    background-color: #F3FFC4;
+    border: 3px solid #63B1FF ;
+   
+}
+td {
+    border: 3px solid #BBACFC;
+    border-radius: 8px; /* redondea esquinas de cada celda */
+    padding: 8px;
+    background-color: #FFAE9E;
+  }
